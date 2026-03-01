@@ -1,0 +1,103 @@
+[
+  {
+    "key": "anthropic",
+    "name": "Anthropic Claude",
+    "models": [
+      { "name": "Claude Opus 4.6", "id": "claude-opus-4-6" },
+      { "name": "Claude Sonnet 4.6", "id": "claude-sonnet-4-6" },
+      { "name": "Claude Haiku 4.5", "id": "claude-haiku-4-5-20251001" },
+      { "name": "Claude Opus 4.5", "id": "claude-opus-4-5-20251101" },
+      { "name": "Claude Opus 4.1", "id": "claude-opus-4-1-20250805" },
+      { "name": "Claude Sonnet 4.5", "id": "claude-sonnet-4-5-20250929" },
+      { "name": "Claude Sonnet 4", "id": "claude-sonnet-4-20250514" },
+      { "name": "Claude Opus 4", "id": "claude-opus-4-20250514" }
+    ]
+  },
+  {
+    "key": "openai",
+    "name": "OpenAI",
+    "models": [
+      { "name": "GPT-5.2", "id": "gpt-5.2" },
+      { "name": "GPT-5.2 Pro", "id": "gpt-5.2-pro" },
+      { "name": "GPT-5.1", "id": "gpt-5.1" },
+      { "name": "GPT-5", "id": "gpt-5" },
+      { "name": "GPT-5 Mini", "id": "gpt-5-mini" },
+      { "name": "GPT-5 Nano", "id": "gpt-5-nano" },
+      { "name": "GPT-4.1", "id": "gpt-4.1" },
+      { "name": "GPT-4.1 Mini", "id": "gpt-4.1-mini" },
+      { "name": "GPT-4.1 Nano", "id": "gpt-4.1-nano" },
+      { "name": "GPT OSS 120B", "id": "gpt-oss-120b" },
+      { "name": "GPT OSS 20B", "id": "gpt-oss-20b" },
+      { "name": "o3 Deep Research", "id": "o3-deep-research" },
+      { "name": "o4 Mini Deep Research", "id": "o4-mini-deep-research" }
+    ]
+  },
+  {
+    "key": "google",
+    "name": "Google Gemini",
+    "models": [
+      { "name": "Gemini 3.1 Pro Preview", "id": "gemini-3.1-pro-preview" },
+      { "name": "Gemini 3 Flash Preview", "id": "gemini-3-flash-preview" },
+      { "name": "Gemini 3.1 Flash Image Preview", "id": "gemini-3.1-flash-image-preview" },
+      { "name": "Gemini 2.5 Pro", "id": "gemini-2.5-pro" },
+      { "name": "Gemini 2.5 Flash", "id": "gemini-2.5-flash" },
+      { "name": "Gemini 2.5 Flash Lite", "id": "gemini-2.5-flash-lite" },
+      { "name": "Gemini 2.5 Flash Image", "id": "gemini-2.5-flash-image" },
+      { "name": "Gemini Embedding", "id": "gemini-embedding-001" }
+    ]
+  },
+  {
+    "key": "xai",
+    "name": "xAI Grok",
+    "models": [
+      { "name": "Grok 4 (0709)", "id": "grok-4-0709" },
+      { "name": "Grok 4 Fast (Reasoning)", "id": "grok-4-fast-reasoning" },
+      { "name": "Grok 4 Fast (Non-Reasoning)", "id": "grok-4-fast-non-reasoning" },
+      { "name": "Grok 4.1 Fast (Reasoning)", "id": "grok-4-1-fast-reasoning" },
+      { "name": "Grok 4.1 Fast (Non-Reasoning)", "id": "grok-4-1-fast-non-reasoning" },
+      { "name": "Grok 3", "id": "grok-3" },
+      { "name": "Grok 3 Mini", "id": "grok-3-mini" },
+      { "name": "Grok Code Fast", "id": "grok-code-fast-1" },
+      { "name": "Grok 2 Vision", "id": "grok-2-vision-1212" },
+      { "name": "Grok 2 Image Gen", "id": "grok-2-image-1212" }
+    ]
+  },
+  {
+    "key": "mistral",
+    "name": "Mistral AI",
+    "models": [
+      { "name": "Mistral Large 3", "id": "mistral-large-3-25-12" },
+      { "name": "Mistral Medium 3.1", "id": "mistral-medium-3-1-25-08" },
+      { "name": "Mistral Small 3.2", "id": "mistral-small-3-2-25-06" },
+      { "name": "Magistral Medium 1.2", "id": "magistral-medium-1-2-25-09" },
+      { "name": "Magistral Small 1.2", "id": "magistral-small-1-2-25-09" },
+      { "name": "Codestral", "id": "codestral-25-08" },
+      { "name": "Devstral 2", "id": "devstral-2-25-12" },
+      { "name": "Ministral 3 14B", "id": "ministral-3-14b-25-12" },
+      { "name": "Ministral 3 8B", "id": "ministral-3-8b-25-12" }
+    ]
+  },
+  {
+    "key": "meta",
+    "name": "Meta Llama",
+    "models": [
+      { "name": "Llama 4 Maverick 17B (Together AI)", "id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8" },
+      { "name": "Llama 4 Scout 17B (Together AI)", "id": "meta-llama/Llama-4-Scout-17B-16E-Instruct" }
+    ]
+  },
+  {
+    "key": "zai",
+    "name": "Z.ai",
+    "models": [
+      { "name": "GLM-5", "id": "glm-5" },
+      { "name": "GLM-4.7", "id": "glm-4.7" },
+      { "name": "GLM-4.7 Flash", "id": "glm-4.7-flash" },
+      { "name": "GLM-4.6", "id": "glm-4.6" },
+      { "name": "GLM-4.6V (Vision)", "id": "glm-4.6v" },
+      { "name": "GLM-4.5", "id": "glm-4.5" },
+      { "name": "GLM-4.5 Air", "id": "glm-4.5-air" },
+      { "name": "GLM-4.5 Flash", "id": "glm-4.5-flash" },
+      { "name": "GLM-4.5V (Vision)", "id": "glm-4.5v" }
+    ]
+  }
+]
